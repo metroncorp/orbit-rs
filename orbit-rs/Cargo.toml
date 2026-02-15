@@ -1,0 +1,18 @@
+[package]
+name = "orbit-rs"
+description = "Orbit — spaced repetition for the mnemonic medium"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[[bin]]
+name = "orbit"
+path = "src/main.rs"
+
+[dependencies]
+gpui.workspace = true
+gpui-component.workspace = true
+anyhow.workspace = true
+
+[lints]
+workspace = true
